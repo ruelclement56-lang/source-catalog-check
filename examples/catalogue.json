@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Sample explainer",
+    "category": "Education",
+    "image": "https://example.com/cover.png",
+    "shortDescription": "An example catalogue entry.",
+    "sources": [
+      {
+        "author": "Example Author",
+        "title": "Sample reference",
+        "type": "article",
+        "description": "A fictional reference for demonstration.",
+        "link": "https://example.com/reference"
+      }
+    ]
+  }
+]
